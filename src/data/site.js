@@ -5,6 +5,7 @@ export const SITE = {
   whatsapp: 'https://wa.me/5551989040555',
   phoneDisplay: '(51) 98904-0555',
   phoneE164: '+5551989040555',
+  email: 'contato@isauraribeiroadvocacia.com.br',
   instagram: 'https://instagram.com/isauraribeiro.adv',
   instagramHandle: '@isauraribeiro.adv',
   // Link do perfil da Isaura no Google (botão Compartilhar do perfil)
