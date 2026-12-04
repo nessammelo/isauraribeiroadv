@@ -32,6 +32,14 @@ Texto. **Negrito** para termos importantes.
 - `draft: true` = artigo fica escondido no site. Só trocar para `false` (ou apagar a linha) depois que a **Isaura aprovar** e a Vera (revisão OAB) liberar.
 - `date`: data da publicação (AAAA-MM-DD).
 
+### Linguagem simples (regra da Isaura)
+Todo texto do site e dos artigos precisa ser fácil de entender por qualquer pessoa, mesmo quem estudou só até a 5ª série.
+- Frases curtas, uma ideia por frase. Parágrafos de 2 a 3 frases.
+- Palavras do dia a dia: "ordem do juiz" em vez de "ofício"; "pai" em vez de "genitor"; "pedir à Justiça" em vez de "ajuizar ação".
+- Se precisar usar um termo jurídico (ex.: alimentos gravídicos), explique logo em seguida, em palavras simples.
+- Fale direto com a leitora ("você"), com exemplos do dia a dia.
+- Teste: leia em voz alta. Se precisar ler duas vezes para entender, simplifique.
+
 ### Regras de texto
 - Use `##` e `###` para subtítulos (o título principal já vem do `title`; não repita `#`).
 - Não colocar assinatura, aviso "conteúdo informativo" nem botão de WhatsApp no texto: o site adiciona tudo isso sozinho, junto com o link para a página da área.

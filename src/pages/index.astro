@@ -50,7 +50,7 @@ const faq = [
       <div style="flex:999 1 380px;display:flex;flex-direction:column;gap:8px">
         <h3>Outras áreas do Direito</h3>
         <p style="color:var(--texto)">Seu caso é de outra área? A Isaura conta com uma rede de advogados parceiros e encaminha você para quem pode te atender.</p>
-        <div class="chips" style="margin-top:6px">{PARTNER_AREAS.map((p) => <span class="chip">{p}</span>)}</div>
+        <div class="chips" style="margin-top:6px">{PARTNER_AREAS.map((p) => <span class="chip">{p.title.replace('Direito ', '')}</span>)}</div>
       </div>
       <a class="btn btn-contorno-escuro" href="/outras-areas/">Ver outras áreas</a>
     </div>

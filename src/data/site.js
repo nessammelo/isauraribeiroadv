@@ -47,4 +47,9 @@ export const CATEGORIES = {
 };
 
 // Áreas atendidas pela rede de advogados parceiros (a confirmar com a Isaura)
-export const PARTNER_AREAS = ['Trabalhista', 'Consumidor', 'Criminal', 'Imobiliário', 'Previdenciário', 'Empresarial'];
+export const PARTNER_AREAS = [
+  { title: 'Direito Trabalhista', text: 'Foi demitida grávida, não recebeu seus direitos na demissão ou enfrenta alguma situação injusta no trabalho? Saiba quais são os seus direitos como trabalhadora.' },
+  { title: 'Direito Imobiliário', text: 'Orientação em questões relacionadas à compra e venda de imóveis, contratos de aluguel, regularização de propriedades e conflitos imobiliários.' },
+  { title: 'Direito Previdenciário', text: 'Teve algum benefício negado pelo INSS ou não sabe se tem direito a recebê-lo? Orientação sobre aposentadorias, salário-maternidade, pensões e outros benefícios.' },
+  { title: 'Direito Criminal', text: 'Orientação e defesa jurídica em situações que envolvam questões criminais, com respeito aos seus direitos, sigilo e responsabilidade em cada etapa do processo.' },
+];

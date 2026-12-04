@@ -1,31 +1,37 @@
 ---
 import Area from '../layouts/Area.astro';
 const faq = [
-  { q: 'A pensão é sempre 30% do salário?', a: 'Não existe um percentual fixo na lei. O valor depende das necessidades da criança e da possibilidade de quem paga.' },
-  { q: 'Posso pedir pensão estando grávida?', a: 'Sim. Existem os alimentos gravídicos, que ajudam nas despesas da gestação e, depois do nascimento, podem virar pensão para a criança.' },
-  { q: 'E se o pai parar de pagar?', a: 'As parcelas em atraso podem ser cobradas na Justiça. A advogada explica as opções conforme o caso.' },
-  { q: 'O pai tem carteira assinada. A pensão pode ser descontada do salário?', a: 'Sim. O juiz pode mandar a empresa descontar a pensão direto do salário e depositar na sua conta, sem depender da boa vontade do pai. Isso vale para o pedido de pensão, para a revisão e também para a cobrança de parcelas atrasadas.' },
-  { q: 'O valor da pensão pode mudar?', a: 'Sim. Se a situação de quem paga ou as necessidades da criança mudarem, é possível pedir revisão.' },
+  { q: 'O pai tem carteira assinada. A pensão pode ser descontada do salário?', a: 'Sim. O juiz pode mandar a empresa tirar o valor da pensão direto do salário do pai e depositar na sua conta todo mês. Assim você não depende da boa vontade dele para receber.' },
+  { q: 'Preciso saber onde o pai trabalha?', a: 'Ajuda muito. Com o nome da empresa (ou a cidade onde ela fica), o pedido de desconto em folha anda mais rápido. Se você não souber, conte o que sabe: muitas vezes dá para descobrir durante o processo.' },
+  { q: 'O desconto vale também para o 13º e as férias?', a: 'Pode valer. Isso fica definido na decisão do juiz ou no acordo.' },
+  { q: 'E se o pai trocar de emprego?', a: 'Avise a advogada assim que souber do novo emprego. Ela pede ao juiz que a nova empresa também faça o desconto.' },
+  { q: 'O pai está devendo pensão. Dá para descontar a dívida do salário?', a: 'Sim. Além da pensão do mês, a lei permite descontar do salário parcelas da dívida, desde que tudo junto não passe da metade do que ele recebe.' },
+  { q: 'A pensão é sempre 30% do salário?', a: 'Não. A lei não fixa um percentual. O valor depende do que a criança precisa e de quanto o pai pode pagar.' },
+  { q: 'O valor da pensão pode mudar?', a: 'Sim. Se a vida de quem paga ou as necessidades da criança mudarem, dá para pedir a revisão do valor.' },
+  { q: 'Posso pedir pensão estando grávida?', a: 'Sim. São os alimentos gravídicos, que ajudam nas despesas da gravidez. Depois que o bebê nasce, eles viram pensão para a criança.' },
 ];
 ---
 <Area title="Pensão alimentícia" seoTitle="Advogada de pensão alimentícia em Porto Alegre" category="pensao"
-  description="Pedido, revisão e cobrança de pensão alimentícia, inclusive durante a gravidez. Orientação jurídica para mães, 100% online."
-  intro="O pai não paga a pensão, paga pouco ou parou de pagar? Entenda os direitos do seu filho e como funciona o pedido, a revisão e a cobrança."
+  description="Pensão com desconto em folha: quando o pai tem carteira assinada, o valor pode sair direto do salário. Pedido, revisão e cobrança de pensão, 100% online."
+  intro="O pai não paga a pensão, paga pouco ou atrasa? Se ele tem carteira assinada, a pensão pode ser descontada direto do salário dele. Entenda como funciona."
   situations={['O pai do seu filho nunca pagou pensão', 'A pensão está atrasada ou parou de ser paga', 'O valor atual não cobre mais as necessidades da criança', 'Você está grávida e o pai não ajuda nas despesas']}
   faq={faq}>
   <h2>O que você precisa saber</h2>
-  <p>A pensão alimentícia é um direito do filho. Ela serve para cobrir as necessidades da criança, como alimentação, moradia, saúde, escola e lazer, e o valor considera tanto essas necessidades quanto a possibilidade de quem paga.</p>
-  <p>É possível pedir pensão mesmo durante a gravidez (alimentos gravídicos), pedir revisão quando a situação muda e cobrar na Justiça quando os pagamentos atrasam. Cada caso é avaliado individualmente.</p>
-  <h2>Pensão com desconto em folha</h2>
-  <p>Quando o pai trabalha com carteira assinada, é servidor público ou recebe aposentadoria, a pensão pode ser descontada direto do salário dele. O juiz manda um ofício para a empresa (ou para o órgão pagador), que passa a separar o valor todo mês e depositar na conta da mãe ou do filho.</p>
-  <p>Na prática, isso traz mais segurança: o valor sai direto da folha, sem depender da boa vontade do pai e sem precisar cobrar dele todo mês. O desconto costuma incidir também sobre o 13º salário e as férias, conforme o que for decidido no processo.</p>
-  <p>O desconto em folha pode ser pedido:</p>
+  <p>A pensão é um direito do seu filho. Ela serve para pagar o que a criança precisa: comida, casa, saúde, escola e lazer. O valor leva em conta o que a criança precisa e quanto o pai pode pagar.</p>
+  <h3>Pensão com desconto em folha</h3>
+  <p>Se o pai tem <strong>carteira assinada</strong>, é servidor público ou é aposentado, a pensão pode sair <strong>direto do salário dele</strong>.</p>
+  <p>Funciona assim: o juiz manda uma ordem para a empresa. A empresa separa o valor da pensão todo mês e deposita na sua conta. Você não precisa cobrar o pai nem esperar ele pagar.</p>
+  <p>Dá para pedir o desconto em folha:</p>
   <ul>
-    <li><strong>No pedido de pensão</strong>, quando o pai nunca pagou</li>
-    <li><strong>Na revisão</strong>, quando o valor precisa mudar e você quer que passe a ser descontado do salário</li>
-    <li><strong>Na cobrança de atrasados</strong>: além da pensão do mês, a lei permite descontar parcelas das dívidas antigas do salário, desde que o total não passe de metade do que ele recebe líquido</li>
+    <li><strong>Quando o pai nunca pagou</strong>, junto com o pedido de pensão</li>
+    <li><strong>Quando o valor precisa mudar</strong>, na revisão da pensão</li>
+    <li><strong>Quando a pensão está atrasada</strong>: além da pensão do mês, parte da dívida também pode ser descontada do salário</li>
   </ul>
-  <p>Para pedir, ajuda muito saber <strong>onde o pai trabalha</strong> (nome da empresa, cidade ou CNPJ). Se você não tiver essa informação, conte o que sabe: em muitos casos é possível descobrir durante o processo.</p>
+  <div class="box" style="background:var(--areia);border-radius:16px;padding:18px 22px;margin:8px 0">
+    <p style="margin:0"><strong>Vai mandar mensagem?</strong> Conte se o pai tem carteira assinada e onde ele trabalha (nome da empresa e cidade). Isso ajuda a advogada a entender o seu caso mais rápido.</p>
+  </div>
+  <h3>Outras situações</h3>
+  <p>Também dá para pedir revisão quando a situação muda, cobrar na Justiça a pensão atrasada e pedir pensão ainda durante a gravidez (alimentos gravídicos). Cada caso é avaliado com calma.</p>
   <h2>Documentos que costumam ser pedidos</h2>
   <ul>
     <li>Seus documentos pessoais (RG e CPF) e comprovante de residência</li>

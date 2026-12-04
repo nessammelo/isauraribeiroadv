@@ -14,11 +14,11 @@ import { PARTNER_AREAS } from '../data/site.js';
   <section class="wrap section">
     <h2 style="margin-bottom:24px">Áreas atendidas pelos parceiros</h2>
     <div class="grid cards">
-      {PARTNER_AREAS.map((p) => (<div class="card"><span class="card-title">{p}</span><span class="card-text">Atendimento feito por advogado parceiro, com encaminhamento pela Isaura.</span></div>))}
+      {PARTNER_AREAS.map((p) => (<div class="card"><span class="card-title">{p.title}</span><span class="card-text">{p.text}</span></div>))}
     </div>
     <div class="prose" style="margin-top:40px">
       <h2>Como funciona o encaminhamento</h2>
-      <p>Você conta o seu caso pelo WhatsApp. Se ele for de outra área, a Isaura indica o advogado parceiro que atua naquele assunto, e o atendimento passa a ser feito diretamente com ele.</p>
+      <p>Você conta o seu caso pelo WhatsApp. Se ele for de outra área, a Isaura encaminha você para o advogado parceiro que atua naquele assunto, e o atendimento passa a ser feito diretamente com ele.</p>
     </div>
   </section>
   <CtaBand title="Seu caso é de outra área?" text="Mande uma mensagem contando o que aconteceu e a gente te encaminha." />
