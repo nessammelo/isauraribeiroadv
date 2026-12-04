@@ -1,33 +1,36 @@
 ---
-title: "Pensão é sempre 30%? O que o juiz realmente olha pra definir o valor"
-description: "Pensão alimentícia não tem percentual fixo. Entenda o que o juiz analisa e como funciona o desconto em folha quando o pai tem carteira assinada."
+title: "Pensão é sempre 30%? Como o juiz decide o valor"
+description: "A lei não diz que a pensão é 30%. Veja o que o juiz olha e como funciona o desconto direto no salário quando o pai tem carteira assinada."
 date: 2026-12-04
 category: pensao
 draft: true
 ---
 
-“É 30% e pronto.” Você já deve ter ouvido isso de alguém. Só que a lei não fala em 30%, e entender isso muda a forma como você se prepara pra pedir a pensão.
+“A pensão é 30% e pronto.” Muita gente fala isso. Mas a lei não diz 30%. Saber disso ajuda você a pedir a pensão do jeito certo.
 
-## De onde saiu esse 30%?
+## A lei não tem um número fixo
 
-O Código Civil não define um número. O artigo 1.694 diz que a pensão deve ser fixada na proporção das **necessidades de quem recebe** e dos **recursos de quem paga**. Na prática, o juiz olha para três pontos:
-- **Necessidade:** quanto custa a vida da criança. Alimentação, moradia, escola, saúde, transporte, roupas e lazer.
-- **Possibilidade:** quanto o pai ganha de verdade e quais são as despesas dele.
-- **Proporcionalidade:** cada um contribui de acordo com a própria renda. A mãe que cuida da criança no dia a dia também está contribuindo.
+A lei (o Código Civil) diz só que a pensão depende de duas coisas: do que a criança **precisa** e do que o pai **pode pagar**. O juiz olha três pontos:
+- **O que a criança precisa:** comida, casa, escola, remédio, transporte, roupa e lazer.
+- **O que o pai pode pagar:** quanto ele ganha de verdade e quanto ele gasta.
+- **A parte de cada um:** cada pai ajuda conforme o que ganha. A mãe que cuida do filho todo dia também está ajudando.
 
-Os 30% aparecem com frequência porque muitas decisões ficam perto disso, mas o valor pode ser menor ou maior, dependendo do caso.
+O 30% aparece muito porque várias decisões ficam perto disso. Mas o valor pode ser menor ou maior.
 
-## Quando o pai tem carteira assinada
+## Pai com carteira assinada: a pensão sai direto do salário
 
-Se o pai trabalha registrado, o mais comum é o juiz fixar um percentual do salário e mandar a empresa **descontar direto na folha** e depositar na sua conta. Isso traz duas vantagens:
-- Você não precisa cobrar ele todo mês.
-- O valor acompanha o salário: se ele recebe aumento, a pensão sobe junto. Também pode incidir sobre 13º e férias, conforme a decisão.
+Quando o pai tem carteira assinada, o juiz costuma mandar a empresa **tirar a pensão direto do salário dele**. Isso se chama **desconto em folha**. A empresa deposita o dinheiro na sua conta todo mês.
 
-## Antes de pedir: a lista que faz diferença
+Por que isso é bom pra você:
+- Você não precisa ficar cobrando ele.
+- Se o salário dele aumenta, a pensão aumenta junto.
+- A pensão também pode ser descontada do 13º e das férias, se o juiz decidir assim.
 
-- Certidão de nascimento da criança.
-- Seus documentos pessoais e comprovante de endereço.
-- O nome da empresa onde o pai trabalha (se souber, o CNPJ ajuda).
-- Uma lista dos gastos mensais da criança, com comprovantes quando tiver.
+## O que separar antes de pedir
 
-Se ficou alguma dúvida sobre o seu caso, vale conversar com uma advogada de família antes de dar o próximo passo.
+- Certidão de nascimento do seu filho.
+- Seus documentos e um comprovante de onde você mora.
+- O nome da empresa onde o pai trabalha. Se souber o CNPJ, melhor ainda.
+- Uma lista do que você gasta com a criança por mês. Guarde notas e recibos quando tiver.
+
+Ficou com dúvida sobre o seu caso? Converse com uma advogada de família antes de dar o próximo passo.

@@ -1,30 +1,36 @@
 ---
-title: "Guarda compartilhada ou unilateral: o que muda no dia a dia do seu filho"
-description: "Guarda compartilhada não é dividir o tempo meio a meio, e não acaba com a pensão. Entenda a diferença entre os tipos de guarda."
+title: "Guarda compartilhada ou unilateral: o que muda pro seu filho"
+description: "Guarda compartilhada não é dividir o tempo da criança no meio e não acaba com a pensão. Entenda os tipos de guarda de um jeito simples."
 date: 2026-12-04
 category: guarda
 draft: true
 ---
 
-Quando um casal com filhos se separa, a pergunta “com quem a criança vai ficar?” costuma vir carregada de medo. Boa parte desse medo vem de confusão entre os tipos de guarda. Vamos separar as coisas.
+Na separação, a pergunta “com quem meu filho vai ficar?” dá medo. Muitas vezes o medo vem de não entender os tipos de guarda. Vamos explicar.
 
 ## Guarda compartilhada é a regra
 
-Desde 2014, o Código Civil diz que a guarda compartilhada é a regra quando os dois pais têm condições de exercer o poder familiar. Ela só fica de fora quando um dos pais diz que não quer a guarda ou quando há risco de violência doméstica ou familiar, situação incluída na lei em 2023.
+Desde 2014, a lei diz que a guarda é compartilhada quando os dois pais podem cuidar do filho. Ela não vale em dois casos:
+- quando um dos pais diz que não quer a guarda;
+- quando existe risco de violência dentro de casa ou na família. Isso entrou na lei em 2023.
 
 ## O que a guarda compartilhada é, e o que não é
 
-- **É:** os dois decidem juntos as coisas importantes da vida da criança, como escola, saúde e religião.
-- **Não é:** dividir o tempo meio a meio. A criança costuma ter uma **casa de referência**, e a convivência com o outro é organizada de acordo com a rotina dela.
-- **Não acaba com a pensão.** Quem tem mais condições continua ajudando nas despesas.
+- **É:** os dois pais decidem juntos as coisas importantes. Por exemplo: escola, saúde e religião.
+- **Não é:** a criança morar metade do tempo em cada casa. Ela costuma ter **uma casa principal**. Os dias com o outro pai são combinados conforme a rotina dela.
+- **Não acaba com a pensão.** Quem ganha mais continua ajudando nas despesas.
 
 ## E a guarda unilateral?
 
-Na guarda unilateral, só um dos pais toma as decisões do dia a dia. O outro mantém o direito de conviver com o filho e de acompanhar como ele está sendo cuidado.
+Na guarda unilateral, só um dos pais decide as coisas do dia a dia. O outro continua com o direito de ver o filho e de saber como ele está sendo cuidado.
 
-## Como a guarda é definida
+## Como a guarda é decidida
 
-- **Por acordo:** os pais combinam e o juiz confere se o acordo protege a criança.
-- **Pelo juiz:** quando não há acordo, ele decide pensando no melhor interesse da criança e pode pedir avaliação de psicólogo e assistente social.
+- **Por acordo:** os pais combinam, e o juiz confere se o combinado é bom pra criança.
+- **Pelo juiz:** quando os pais não se entendem, o juiz decide pensando no que é melhor pra criança. Ele pode pedir a ajuda de um psicólogo e de uma assistente social.
 
-Cada família tem uma rotina diferente. Se você está passando por isso e tem dúvidas, uma advogada de família pode te ajudar a entender as opções.
+## Com a guarda e os dias de visita definidos pelo juiz
+
+Fica escrito quem cuida de quê e em que dias e horários o pai busca e devolve a criança. Se ele não cumprir, você pode pedir à Justiça que a decisão seja cumprida.
+
+Cada família tem uma rotina. Se você está passando por isso, uma advogada de família pode explicar as opções pro seu caso.

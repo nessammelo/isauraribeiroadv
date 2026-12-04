@@ -1,35 +1,35 @@
 ---
 title: "Pensão atrasada: o que fazer quando o pai para de pagar"
-description: "Não precisa esperar três meses pra cobrar pensão atrasada. Veja os caminhos, incluindo desconto em folha e prisão civil."
+description: "Você não precisa esperar três meses pra cobrar pensão atrasada. Veja os caminhos, como o desconto no salário e a prisão do pai."
 date: 2026-12-04
 category: pensao
 draft: true
 ---
 
-O mês vira, a conta chega e a pensão não cai. Se isso está acontecendo com você, saiba que existem caminhos na Justiça pra cobrar, e alguns são bem rápidos.
+O mês vira, as contas chegam e a pensão não cai. Se isso está acontecendo com você, saiba: dá pra cobrar na Justiça, e alguns caminhos são rápidos.
 
 ## Não precisa esperar três meses
 
-É comum ouvir que só dá pra cobrar depois de três meses de atraso. Não é verdade: **uma parcela atrasada já permite cobrar**. O número três tem a ver com outra regra, explicada abaixo.
+Muita gente acha que só pode cobrar depois de três meses sem pagamento. Não é verdade. **Com um mês atrasado você já pode cobrar.** O número três tem a ver com outra regra, que explicamos abaixo.
 
-## Caminho 1: pedido de prisão
+## Caminho 1: pedir a prisão do pai
 
-A prisão civil serve pra pressionar o pagamento das parcelas mais recentes:
-- Ela cobre as **três últimas parcelas antes da ação** e as que vencerem durante o processo.
-- O pai é intimado pra pagar, provar que pagou ou justificar em **3 dias**.
-- Se não fizer nada disso, o juiz pode decretar prisão de **1 a 3 meses**.
-- A prisão **não apaga a dívida**. Se ele pagar, a ordem de prisão é suspensa.
+A prisão serve pra pressionar o pai a pagar os meses mais recentes:
+- Ela vale para os **últimos três meses** antes do pedido e para os meses que vencerem depois.
+- O pai recebe um aviso da Justiça. Ele tem **3 dias** pra pagar, mostrar que pagou ou explicar por que não pagou.
+- Se ele não fizer nada disso, o juiz pode mandar prender por **1 a 3 meses**.
+- A prisão **não apaga a dívida**. Se ele pagar, sai a ordem de prisão.
 
-## Caminho 2: desconto em folha
+## Caminho 2: desconto direto no salário
 
-Se o pai tem carteira assinada, o juiz pode mandar a empresa descontar do salário a pensão do mês **e também uma parte dos atrasados**. Somando tudo, o desconto pode chegar a até 50% do que ele recebe líquido.
+Se o pai tem carteira assinada, o juiz pode mandar a empresa **tirar do salário dele** a pensão do mês **e mais uma parte do que está atrasado**. Isso se chama desconto em folha. Somando tudo, o desconto pode chegar a até metade do que ele recebe.
 
-## Caminho 3: parcelas mais antigas
+## Caminho 3: meses mais antigos
 
-O que venceu antes das três últimas parcelas não leva à prisão, mas pode ser cobrado com bloqueio de conta e penhora de bens.
+Os meses mais antigos não dão prisão. Mas dá pra cobrar de outro jeito: o juiz pode bloquear dinheiro da conta do pai ou pegar bens dele pra pagar a dívida.
 
 ## Guarde as provas
 
-Anote as datas e guarde os extratos que mostram os meses sem depósito. Isso facilita muito a cobrança.
+Anote as datas e guarde os extratos do banco que mostram os meses sem depósito. Isso ajuda muito na cobrança.
 
-Cada caso tem detalhes próprios. Se a pensão está atrasada e você não sabe por onde começar, procure uma advogada de família.
+Cada caso tem seus detalhes. Se a pensão está atrasada e você não sabe por onde começar, procure uma advogada de família.
