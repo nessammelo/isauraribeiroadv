@@ -1,0 +1,38 @@
+---
+import { SITE, AREAS } from '../data/site.js';
+const year = new Date().getFullYear();
+---
+<footer class="site-footer">
+  <div class="wrap cols">
+    <div class="col">
+      <span class="f-title">{SITE.name}</span>
+      <span>{SITE.oab}</span>
+      <span>{SITE.city} · atendimento 100% online</span>
+    </div>
+    <div class="col">
+      <span class="f-head">Áreas</span>
+      {AREAS.map((a) => <a href={`/${a.slug}/`}>{a.title}</a>)}
+      <a href="/outras-areas/">Outras áreas (parceiros)</a>
+    </div>
+    <div class="col">
+      <span class="f-head">Contato</span>
+      <a href={SITE.whatsapp}>WhatsApp {SITE.phoneDisplay}</a>
+      <a href={SITE.instagram}>Instagram {SITE.instagramHandle}</a>
+      <a href="/contato/">Página de contato</a>
+    </div>
+  </div>
+  <div class="wrap legal">
+    <span>Conteúdo informativo. Não substitui a consulta com uma advogada.</span>
+    <span>© {year} {SITE.name} · <a href="/politica-de-privacidade/">Política de privacidade</a></span>
+  </div>
+</footer>
+<style>
+  .site-footer{background:var(--tinta);color:#D9C6D2;font-size:14px}
+  .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:28px;padding-top:48px;padding-bottom:32px}
+  .col{display:flex;flex-direction:column;gap:6px}
+  .col a{color:#D9C6D2}
+  .f-title{color:var(--creme);font-weight:700;font-size:18px}
+  .f-head{color:var(--creme);font-weight:600}
+  .legal{border-top:1px solid var(--texto);padding-top:18px;padding-bottom:24px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;font-size:12px;color:#B8A3AF}
+  .legal a{color:#B8A3AF}
+</style>

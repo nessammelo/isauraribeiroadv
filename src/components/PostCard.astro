@@ -1,0 +1,13 @@
+---
+import { CATEGORIES } from '../data/site.js';
+interface Props { post: any }
+const { post } = Astro.props;
+const date = post.data.date.toLocaleDateString('pt-BR', { month: 'short', year: 'numeric', timeZone: 'UTC' });
+---
+<a class="card post-card" href={`/conteudos/${post.id}/`}>
+  <div class="cover">{CATEGORIES[post.data.category]}</div>
+  <div class="body">
+    <span class="card-title" style="font-size:18px;line-height:1.35">{post.data.title}</span>
+    <span class="meta">{date} · Isaura Ribeiro</span>
+  </div>
+</a>

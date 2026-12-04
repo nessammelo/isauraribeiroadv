@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { PARTNER_AREAS } from '../data/site.js';
+---
+<Base title="Outras áreas do Direito" description="A Isaura Ribeiro conta com uma rede de advogados parceiros e encaminha clientes para atendimento em outras áreas do Direito.">
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:56px;padding-bottom:64px;display:flex;flex-direction:column;gap:18px">
+      <nav aria-label="Você está em" class="breadcrumb"><a href="/">Início</a> › Outras áreas</nav>
+      <h1>Outras áreas do Direito</h1>
+      <p class="lead">O foco do escritório é o Direito de Família. Para outros assuntos, a Isaura conta com uma rede de advogados parceiros e encaminha você para quem pode te atender.</p>
+    </div>
+  </section>
+  <section class="wrap section">
+    <h2 style="margin-bottom:24px">Áreas atendidas pelos parceiros</h2>
+    <div class="grid cards">
+      {PARTNER_AREAS.map((p) => (<div class="card"><span class="card-title">{p}</span><span class="card-text">Atendimento feito por advogado parceiro, com encaminhamento pela Isaura.</span></div>))}
+    </div>
+    <div class="prose" style="margin-top:40px">
+      <h2>Como funciona o encaminhamento</h2>
+      <p>Você conta o seu caso pelo WhatsApp. Se ele for de outra área, a Isaura indica o advogado parceiro que atua naquele assunto, e o atendimento passa a ser feito diretamente com ele.</p>
+    </div>
+  </section>
+  <CtaBand title="Seu caso é de outra área?" text="Mande uma mensagem contando o que aconteceu e a gente te encaminha." />
+</Base>

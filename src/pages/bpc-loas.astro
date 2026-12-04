@@ -1,0 +1,25 @@
+---
+import Area from '../layouts/Area.astro';
+const faq = [
+  { q: 'Criança autista tem direito ao BPC?', a: 'Pode ter, desde que a condição cause impedimento de longo prazo e a família cumpra o critério de renda. Cada caso é avaliado pelo INSS.' },
+  { q: 'O BPC foi negado. Ainda dá para fazer algo?', a: 'Sim. É possível recorrer no próprio INSS e, depois, pedir o benefício na Justiça Federal. Os prazos contam a partir do comunicado.' },
+  { q: 'Quem recebe BPC recebe 13º?', a: 'Não. O BPC é um benefício assistencial e não paga 13º salário.' },
+  { q: 'Preciso estar no CadÚnico?', a: 'Sim. A inscrição no CadÚnico, atualizada, é exigida para pedir e manter o benefício.' },
+];
+---
+<Area title="BPC/LOAS" seoTitle="Advogada de BPC/LOAS em Porto Alegre" category="bpc-loas"
+  description="BPC/LOAS para crianças com deficiência ou autismo e para idosos: pedido, recurso e ação na Justiça Federal. Orientação 100% online."
+  intro="O BPC/LOAS é um benefício de um salário mínimo por mês para pessoas com deficiência e idosos a partir de 65 anos de famílias de baixa renda."
+  situations={['Seu filho tem deficiência ou autismo', 'Você quer pedir o BPC para um familiar idoso', 'O INSS negou o benefício', 'O benefício foi suspenso ou chamado para revisão']}
+  faq={faq}>
+  <h2>O que você precisa saber</h2>
+  <p>O Benefício de Prestação Continuada (BPC), previsto na LOAS, é pago pelo INSS a pessoas com deficiência de longo prazo e a idosos a partir de 65 anos, quando a renda da família por pessoa fica dentro do limite previsto em lei.</p>
+  <p>Não é preciso ter contribuído para o INSS. Em compensação, o benefício exige CadÚnico atualizado e passa por avaliação médica e social, no caso de pessoas com deficiência.</p>
+  <h2>Documentos que costumam ser pedidos</h2>
+  <ul>
+    <li>Documentos pessoais de quem vai receber e de todos da casa</li>
+    <li>Comprovante de inscrição atualizada no CadÚnico</li>
+    <li>Laudos e exames médicos com o CID, no caso de deficiência</li>
+    <li>Comprovantes de renda e de gastos com saúde da família</li>
+  </ul>
+</Area>

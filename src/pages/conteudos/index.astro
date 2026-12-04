@@ -1,0 +1,24 @@
+---
+import Base from '../../layouts/Base.astro';
+import PostCard from '../../components/PostCard.astro';
+import { CATEGORIES } from '../../data/site.js';
+import { getPosts } from '../../data/posts.js';
+const posts = await getPosts();
+const used = Object.keys(CATEGORIES).filter((c) => posts.some((p) => p.data.category === c));
+---
+<Base title="Conteúdos" description="Artigos sobre pensão alimentícia, guarda, divórcio, inventário e BPC/LOAS, escritos em linguagem simples para mães.">
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;gap:18px">
+      <span class="eyebrow">Conteúdos</span>
+      <h1>Tire suas dúvidas</h1>
+      <p class="lead">Artigos sobre os direitos das mães e das crianças, em linguagem simples.</p>
+    </div>
+  </section>
+  <section class="wrap section">
+    <nav aria-label="Categorias" class="chips" style="margin-bottom:28px">
+      <a class="chip" href="/conteudos/" aria-current="page">Todos</a>
+      {used.map((c) => <a class="chip" href={`/conteudos/categoria/${c}/`}>{CATEGORIES[c]}</a>)}
+    </nav>
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">{posts.map((p) => <PostCard post={p} />)}</div>
+  </section>
+</Base>

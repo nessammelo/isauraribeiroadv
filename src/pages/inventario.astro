@@ -1,0 +1,25 @@
+---
+import Area from '../layouts/Area.astro';
+const faq = [
+  { q: 'Existe prazo para abrir o inventário?', a: 'Sim, a lei prevê prazo para abrir o inventário depois do falecimento, e o atraso pode gerar multa no imposto de transmissão, conforme o estado.' },
+  { q: 'Dá para fazer inventário em cartório?', a: 'Quando todos os herdeiros estão de acordo e os requisitos legais são cumpridos, o inventário pode ser feito em cartório.' },
+  { q: 'A pessoa não deixou bens. Precisa de inventário?', a: 'Em alguns casos pode ser necessário um inventário negativo, por exemplo para comprovar que não há bens ou dívidas.' },
+  { q: 'E se os herdeiros não chegarem a um acordo?', a: 'Nesse caso o inventário é feito na Justiça, e o juiz decide a partilha conforme a lei.' },
+];
+---
+<Area title="Inventário e herança" seoTitle="Advogada de inventário em Porto Alegre" category="inventario"
+  description="Inventário judicial ou em cartório, partilha de bens, herança e testamento. Orientação jurídica 100% online."
+  intro="Quando alguém da família falece, o inventário organiza a divisão dos bens entre os herdeiros. Entenda como funciona e por onde começar."
+  situations={['Um familiar faleceu e deixou bens', 'Os herdeiros querem fazer a partilha de forma rápida', 'Os herdeiros não estão de acordo', 'Você quer planejar a herança ou fazer um testamento']}
+  faq={faq}>
+  <h2>O que você precisa saber</h2>
+  <p>O inventário é o procedimento que levanta os bens, as dívidas e os herdeiros de quem faleceu, para então fazer a partilha. Ele pode ser feito em cartório, quando há acordo e os requisitos são cumpridos, ou na Justiça.</p>
+  <p>Também é possível planejar a sucessão em vida, por exemplo com testamento, para evitar conflitos futuros.</p>
+  <h2>Documentos que costumam ser pedidos</h2>
+  <ul>
+    <li>Certidão de óbito e documentos pessoais de quem faleceu</li>
+    <li>Documentos dos herdeiros e do cônjuge ou companheiro</li>
+    <li>Documentos dos bens (matrículas de imóveis, veículos, extratos)</li>
+    <li>Informações sobre dívidas e testamento, se houver</li>
+  </ul>
+</Area>

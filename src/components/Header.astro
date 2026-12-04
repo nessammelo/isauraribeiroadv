@@ -1,0 +1,29 @@
+---
+import { SITE } from '../data/site.js';
+---
+<header class="site-header">
+  <div class="wrap bar">
+    <a href="/" class="logo">
+      <span class="logo-name">Isaura Ribeiro</span>
+      <span class="logo-sub">Advocacia · {SITE.oab}</span>
+    </a>
+    <nav aria-label="Menu principal" class="nav">
+      <a class="navlink" href="/#areas">Áreas de atuação</a>
+      <a class="navlink" href="/como-funciona/">Como funciona</a>
+      <a class="navlink" href="/sobre/">Sobre</a>
+      <a class="navlink" href="/conteudos/">Conteúdos</a>
+      <a class="btn btn-escuro nav-cta" href={SITE.whatsapp}>Fale pelo WhatsApp</a>
+    </nav>
+  </div>
+</header>
+<style>
+  .site-header{border-bottom:1px solid var(--linha);background:var(--creme)}
+  .bar{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:16px;padding-top:16px;padding-bottom:16px}
+  .logo{text-decoration:none;color:var(--ameixa);display:flex;flex-direction:column}
+  .logo-name{font-weight:700;font-size:20px;letter-spacing:.5px}
+  .logo-sub{font-size:12px;color:var(--mudo)}
+  .nav{display:flex;flex-wrap:wrap;align-items:center;gap:24px;font-size:15px;font-weight:500}
+  .navlink{color:var(--ameixa);text-decoration:none}
+  .nav-cta{min-height:44px;padding:10px 20px}
+  @media(max-width:760px){.navlink{display:none}}
+</style>

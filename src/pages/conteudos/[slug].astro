@@ -1,0 +1,36 @@
+---
+import Base from '../../layouts/Base.astro';
+import CtaBand from '../../components/CtaBand.astro';
+import { render } from 'astro:content';
+import { CATEGORIES, AREAS, SITE } from '../../data/site.js';
+import { getPosts } from '../../data/posts.js';
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const area = AREAS.find((a) => a.category === post.data.category);
+const date = post.data.date.toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+const article = { '@context': 'https://schema.org', '@type': 'Article', headline: post.data.title, description: post.data.description, datePublished: post.data.date.toISOString(), author: { '@type': 'Person', name: SITE.lawyer }, inLanguage: 'pt-BR' };
+---
+<Base title={post.data.title} description={post.data.description} jsonld={article}>
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:48px;padding-bottom:56px;display:flex;flex-direction:column;gap:16px;max-width:820px">
+      <nav aria-label="Você está em" class="breadcrumb"><a href="/conteudos/">Conteúdos</a> › <a href={`/conteudos/categoria/${post.data.category}/`}>{CATEGORIES[post.data.category]}</a></nav>
+      <h1 style="font-size:clamp(28px,5vw,40px)">{post.data.title}</h1>
+      <p style="color:#D9C6D2;font-size:14px">{date} · Por {SITE.lawyer}, {SITE.oab}</p>
+    </div>
+  </section>
+  <article class="wrap section" style="max-width:820px">
+    <div class="prose"><Content /></div>
+    <p class="meta" style="margin-top:32px">Conteúdo informativo. Cada caso tem particularidades e não substitui a consulta com uma advogada.</p>
+    {area && (
+      <div class="box" style="margin-top:32px;display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between">
+        <span style="font-weight:600;color:var(--ameixa)">Saiba mais sobre {area.title.toLowerCase()}</span>
+        <a class="btn btn-contorno-escuro" href={`/${area.slug}/`}>Ver a página</a>
+      </div>
+    )}
+  </article>
+  <CtaBand />
+</Base>

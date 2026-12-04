@@ -1,0 +1,25 @@
+---
+import Area from '../layouts/Area.astro';
+const faq = [
+  { q: 'Preciso esperar algum prazo para me divorciar?', a: 'Não. Hoje o divórcio pode ser pedido a qualquer momento, sem prazo mínimo de separação.' },
+  { q: 'Dá para fazer o divórcio em cartório?', a: 'Quando há acordo e alguns requisitos são cumpridos, o divórcio pode ser feito em cartório, de forma mais rápida.' },
+  { q: 'E se o outro não quiser se divorciar?', a: 'O divórcio não depende da concordância do outro. Sem acordo, ele é pedido na Justiça.' },
+  { q: 'Fui casada só no papel da união estável. Também preciso formalizar o fim?', a: 'É recomendável, principalmente quando há bens, filhos ou pensão envolvidos.' },
+];
+---
+<Area title="Divórcio" seoTitle="Advogada de divórcio em Porto Alegre" category="divorcio"
+  description="Divórcio e dissolução de união estável, com ou sem acordo, em cartório ou na Justiça. Orientação jurídica 100% online."
+  intro="Divórcio e fim de união estável, com ou sem acordo, incluindo partilha de bens, guarda e pensão dos filhos."
+  situations={['Você quer se divorciar e há acordo entre os dois', 'O outro não aceita o divórcio', 'Vocês viviam em união estável e querem formalizar o fim', 'Há bens, filhos ou pensão para organizar']}
+  faq={faq}>
+  <h2>O que você precisa saber</h2>
+  <p>O divórcio pode ser consensual, quando os dois concordam com os termos, ou litigioso, quando não há acordo. No mesmo processo costumam ser resolvidos a partilha dos bens, a guarda, a convivência e a pensão dos filhos.</p>
+  <p>A dissolução da união estável segue caminhos parecidos e também pode ser feita em cartório ou na Justiça, conforme o caso.</p>
+  <h2>Documentos que costumam ser pedidos</h2>
+  <ul>
+    <li>Documentos pessoais e certidão de casamento (ou comprovação da união estável)</li>
+    <li>Certidão de nascimento dos filhos</li>
+    <li>Documentos dos bens (imóveis, veículos, contas)</li>
+    <li>Comprovantes de renda, quando houver pensão envolvida</li>
+  </ul>
+</Area>

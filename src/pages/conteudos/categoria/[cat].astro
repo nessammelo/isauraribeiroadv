@@ -1,0 +1,25 @@
+---
+import Base from '../../../layouts/Base.astro';
+import PostCard from '../../../components/PostCard.astro';
+import { CATEGORIES } from '../../../data/site.js';
+import { getPosts } from '../../../data/posts.js';
+export async function getStaticPaths() {
+  const posts = await getPosts();
+  return Object.keys(CATEGORIES).filter((c) => posts.some((p) => p.data.category === c))
+    .map((cat) => ({ params: { cat }, props: { posts: posts.filter((p) => p.data.category === cat) } }));
+}
+const { cat } = Astro.params;
+const { posts } = Astro.props;
+const name = CATEGORIES[cat];
+---
+<Base title={`Conteúdos sobre ${name}`} description={`Artigos sobre ${name}, em linguagem simples para mães.`}>
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;gap:18px">
+      <nav aria-label="Você está em" class="breadcrumb"><a href="/conteudos/">Conteúdos</a> › {name}</nav>
+      <h1>{name}</h1>
+    </div>
+  </section>
+  <section class="wrap section">
+    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">{posts.map((p) => <PostCard post={p} />)}</div>
+  </section>
+</Base>

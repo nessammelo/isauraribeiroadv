@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import Faq from '../components/Faq.astro';
+import CtaBand from '../components/CtaBand.astro';
+const faq = [
+  { q: 'Preciso ir ao escritório?', a: 'Não. Todo o atendimento pode ser feito pelo WhatsApp e por videochamada.' },
+  { q: 'Como envio os documentos?', a: 'Por foto ou arquivo digital, pelo WhatsApp ou e-mail. A advogada orienta o que é necessário em cada caso.' },
+  { q: 'Os meus dados ficam protegidos?', a: 'Sim. As informações são usadas apenas para o atendimento e tratadas com sigilo profissional.' },
+];
+---
+<Base title="Como funciona o atendimento online" description="Atendimento jurídico 100% online pelo WhatsApp ou por vídeo: veja o passo a passo e o que separar para a primeira conversa.">
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:56px;padding-bottom:64px;display:flex;flex-direction:column;gap:18px">
+      <span class="eyebrow">Atendimento 100% online</span>
+      <h1>Como funciona</h1>
+      <p class="lead">Você resolve tudo sem sair de casa: conversa, envio de documentos e acompanhamento do processo.</p>
+    </div>
+  </section>
+  <section class="wrap section prose">
+    <h2>1. Você manda uma mensagem</h2>
+    <p>Pelo WhatsApp, conte em poucas linhas o que está acontecendo. Não precisa saber termos jurídicos.</p>
+    <h2>2. Conversa com a advogada</h2>
+    <p>Por vídeo ou pelo próprio WhatsApp, a Isaura entende o seu caso, tira dúvidas e explica os caminhos possíveis.</p>
+    <h2>3. Documentos e acompanhamento</h2>
+    <p>Os documentos são enviados digitalmente, e você acompanha o andamento sem precisar ir ao escritório.</p>
+    <h2>O que ter em mãos</h2>
+    <ul>
+      <li>Seus documentos pessoais</li>
+      <li>Documentos relacionados ao caso (certidões, comprovantes, decisões anteriores)</li>
+      <li>Um resumo do que aconteceu, com datas aproximadas</li>
+    </ul>
+  </section>
+  <div class="wrap section-sm"><Faq items={faq} /></div>
+  <CtaBand />
+</Base>

@@ -1,0 +1,20 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site.js';
+---
+<Base title="Contato" description="Fale com a advogada Isaura Ribeiro pelo WhatsApp. Atendimento 100% online.">
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:56px;padding-bottom:64px;display:flex;flex-direction:column;gap:18px">
+      <h1>Contato</h1>
+      <p class="lead">A forma mais rápida de falar com a Isaura é pelo WhatsApp. Conte em poucas linhas o que está acontecendo.</p>
+      <div><a class="btn btn-amarelo" href={SITE.whatsapp}>Fale pelo WhatsApp</a></div>
+    </div>
+  </section>
+  <section class="wrap section">
+    <div class="grid cards">
+      <a class="card" href={SITE.whatsapp}><span class="card-title">WhatsApp</span><span class="card-text">{SITE.phoneDisplay}</span></a>
+      <a class="card" href={SITE.instagram}><span class="card-title">Instagram</span><span class="card-text">{SITE.instagramHandle}</span></a>
+      <div class="card"><span class="card-title">Escritório</span><span class="card-text">{SITE.city}/RS · atendimento 100% online</span></div>
+    </div>
+  </section>
+</Base>

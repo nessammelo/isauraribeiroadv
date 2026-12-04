@@ -1,0 +1,20 @@
+---
+import { SITE } from '../data/site.js';
+interface Props { title?: string; text?: string }
+const { title = 'Ficou com alguma dúvida?', text = 'Mande uma mensagem e conte o seu caso. O atendimento é 100% online.' } = Astro.props;
+---
+<section class="cta-band">
+  <div class="wrap row">
+    <div class="txt">
+      <h2>{title}</h2>
+      <p>{text}</p>
+    </div>
+    <a class="btn btn-amarelo" href={SITE.whatsapp}>Fale pelo WhatsApp</a>
+  </div>
+</section>
+<style>
+  .row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px;padding-top:56px;padding-bottom:56px}
+  .txt{flex:999 1 420px;display:flex;flex-direction:column;gap:8px}
+  .txt h2{font-size:clamp(24px,4vw,30px)}
+  .txt p{color:#F2DDE6}
+</style>

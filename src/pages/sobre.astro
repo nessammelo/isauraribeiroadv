@@ -1,0 +1,24 @@
+---
+import Base from '../layouts/Base.astro';
+import CtaBand from '../components/CtaBand.astro';
+import { SITE } from '../data/site.js';
+---
+<Base title="Sobre a Isaura Ribeiro" description="Isaura Ribeiro é advogada de Direito de Família, nascida em Esteio/RS, com escritório em Porto Alegre e atendimento 100% online.">
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:56px;padding-bottom:64px;display:flex;flex-direction:column;gap:18px">
+      <span class="eyebrow">Advogada das mamães</span>
+      <h1>Sobre a Isaura</h1>
+    </div>
+  </section>
+  <section class="wrap split section" style="align-items:flex-start">
+    <div style="flex:1 1 280px;display:flex;justify-content:center"><div class="photo" style="width:280px;height:340px">Foto da Isaura</div></div>
+    <div class="main prose">
+      <p>Isaura Ribeiro é advogada de Direito de Família, nascida em Esteio, no Rio Grande do Sul, com escritório em Porto Alegre.</p>
+      <p>Vinda de uma família humilde, cresceu sem a mãe e sem conhecer o pai. Essa história a aproximou das mães solo, que hoje são o centro do seu trabalho.</p>
+      <p>O escritório funciona de forma 100% online, para que as clientes possam ser orientadas sem sair de casa. Os principais temas são pensão alimentícia, guarda e convivência dos filhos, divórcio, inventário e herança, curatela e BPC/LOAS.</p>
+      <p>Além da advocacia, a Isaura coordena grupos de mulheres em trabalho voluntário.</p>
+      <p class="meta">{SITE.lawyer} · {SITE.oab}</p>
+    </div>
+  </section>
+  <CtaBand />
+</Base>

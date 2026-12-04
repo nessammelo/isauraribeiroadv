@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import { SITE } from '../data/site.js';
+---
+<Base title="Política de privacidade" description="Como o site da Isaura Ribeiro Advocacia trata dados pessoais, conforme a LGPD.">
+  <section class="wrap section prose">
+    <h1>Política de privacidade</h1>
+    <p>Este site é mantido por {SITE.lawyer} ({SITE.oab}). Respeitamos a sua privacidade e tratamos dados pessoais conforme a Lei Geral de Proteção de Dados (Lei 13.709/2018).</p>
+    <h2>Quais dados coletamos</h2>
+    <p>O site não tem formulários nem área de cadastro. Quando você entra em contato pelo WhatsApp, os dados que você envia (nome, telefone e informações do seu caso) são usados apenas para responder e prestar o atendimento jurídico.</p>
+    <h2>Sigilo</h2>
+    <p>Todas as informações compartilhadas são protegidas pelo sigilo profissional da advocacia e não são vendidas nem repassadas a terceiros, exceto quando você pede o encaminhamento a um advogado parceiro.</p>
+    <h2>Estatísticas de acesso</h2>
+    <p>Podemos usar ferramentas de estatística para entender quantas pessoas visitam o site, sem identificar quem você é.</p>
+    <h2>Seus direitos</h2>
+    <p>Você pode pedir a qualquer momento a confirmação, correção ou exclusão dos seus dados pelo WhatsApp {SITE.phoneDisplay}.</p>
+  </section>
+</Base>

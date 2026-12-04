@@ -1,0 +1,53 @@
+:root{
+  --ameixa:#3B1F33; --ameixa-2:#5A3550; --tinta:#2B1A26; --creme:#FBF6EF; --areia:#F3E9DC;
+  --linha:#E8DCCB; --mostarda:#E6BA55; --vinho:#7A2848; --texto:#4A3843; --mudo:#6B5562;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--creme);color:var(--tinta);font-family:Poppins,system-ui,sans-serif;font-size:16px;line-height:1.6}
+img{max-width:100%;height:auto}
+a{color:var(--vinho)} a:hover{color:var(--ameixa)}
+h1,h2,h3{color:var(--ameixa);line-height:1.2;margin:0}
+h1{font-size:clamp(32px,6vw,48px)} h2{font-size:clamp(26px,4.5vw,34px)} h3{font-size:20px}
+p{margin:0}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+@media(max-width:760px){.wrap{padding:0 20px}}
+.eyebrow{color:var(--vinho);font-weight:600;font-size:14px;letter-spacing:2px;text-transform:uppercase}
+.on-dark .eyebrow{color:var(--mostarda)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 26px;border-radius:999px;font-weight:600;text-decoration:none;border:1.5px solid transparent}
+.btn-amarelo{background:var(--mostarda);color:var(--ameixa)} .btn-amarelo:hover{background:#f0c86a;color:var(--ameixa)}
+.btn-escuro{background:var(--ameixa);color:var(--creme)} .btn-escuro:hover{background:var(--ameixa-2);color:var(--creme)}
+.btn-contorno{border-color:currentColor;color:var(--creme)} .btn-contorno:hover{color:var(--mostarda)}
+.btn-contorno-escuro{border-color:var(--ameixa);color:var(--ameixa)}
+.section{padding:72px 0} .section-sm{padding:48px 0}
+.on-dark{background:var(--ameixa);color:var(--creme)} .on-dark h1,.on-dark h2,.on-dark h3{color:var(--creme)}
+.lead{font-size:18px;color:#E9DDE4;max-width:720px}
+.grid{display:grid;gap:20px}
+.cards{grid-template-columns:repeat(auto-fit,minmax(300px,1fr))}
+.card{background:#fff;border:1px solid var(--linha);border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:12px;text-decoration:none;color:var(--tinta)}
+a.card:hover{border-color:var(--vinho);color:var(--tinta)}
+.card-title{font-size:20px;font-weight:600;color:var(--ameixa)}
+.card-text{font-size:15px;color:#5C4855}
+.card-more{color:var(--vinho);font-weight:600;font-size:14px;margin-top:auto}
+.box{background:var(--areia);border-radius:20px;padding:28px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#fff;border:1px solid #E2D2C0;color:var(--ameixa);font-size:14px;font-weight:500;padding:8px 14px;border-radius:999px;text-decoration:none}
+.photo{border-radius:24px;background:#E2D2C0;display:flex;align-items:center;justify-content:center;color:var(--mudo);font-size:14px;text-align:center}
+.prose{font-size:17px;line-height:1.75;color:var(--texto);max-width:720px}
+.prose>*+*{margin-top:1em}
+.prose h2{font-size:26px;margin-top:1.6em} .prose h3{font-size:20px;margin-top:1.4em}
+.prose ul,.prose ol{padding-left:22px} .prose li+li{margin-top:.35em}
+.faq details{background:#fff;border:1px solid var(--linha);border-radius:16px;margin-bottom:12px}
+.faq summary{cursor:pointer;font-weight:600;color:var(--ameixa);padding:16px 22px;min-height:56px;display:flex;align-items:center;justify-content:space-between;gap:12px;list-style:none}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:'+';font-size:20px} .faq details[open] summary::after{content:'−'}
+.faq details p{padding:0 22px 18px;color:var(--texto)}
+.breadcrumb{font-size:13px;color:#D9C6D2} .breadcrumb a{color:#D9C6D2}
+.split{display:flex;flex-wrap:wrap;gap:clamp(28px,5vw,48px)}
+.split>.main{flex:999 1 560px;min-width:0} .split>.side{flex:1 1 280px}
+.cta-band{background:var(--vinho);color:var(--creme)} .cta-band h2{color:var(--creme)}
+.post-card .cover{height:140px;background:var(--ameixa);color:var(--mostarda);display:flex;align-items:flex-end;padding:20px;font-weight:600;font-size:13px;letter-spacing:1.5px;text-transform:uppercase;border-radius:20px 20px 0 0}
+.post-card{padding:0;overflow:hidden} .post-card .body{padding:22px;display:flex;flex-direction:column;gap:8px}
+.meta{font-size:13px;color:var(--mudo)}
+.visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+:focus-visible{outline:3px solid var(--mostarda);outline-offset:2px}

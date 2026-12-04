@@ -1,0 +1,22 @@
+# Endereços do site antigo (WordPress) -> novos endereços. 301 = mudança permanente, preserva o Google.
+/about-page/            /sobre/                       301
+/about-page             /sobre/                       301
+/news-2/                /conteudos/                   301
+/news-2                 /conteudos/                   301
+/blog/                  /conteudos/                   301
+/servicos               /#areas                       301
+/servicos/              /#areas                       301
+/links/                 /contato/                     301
+/links                  /contato/                     301
+/category/bpc-loas/     /conteudos/categoria/bpc-loas/ 301
+/category/bpc-loas/*    /conteudos/categoria/bpc-loas/ 301
+/category/uncategorized/  /conteudos/                 301
+/uncategorized/hello-world/  /conteudos/pensao-alimenticia-para-gestante/  301
+/uncategorized/hello-world   /conteudos/pensao-alimenticia-para-gestante/  301
+/bpc-loas/tudo-que-voce-precisa-saber-sobre-o-bpc-loas-direitos-requisitos-e-processo-de-solicitacao/  /conteudos/bpc-loas-direitos-requisitos-e-como-pedir/  301
+/bpc-loas/guia-completo-para-idosos-omo-solicitar-o-bpc-loas/  /conteudos/bpc-loas-para-idosos-como-pedir/  301
+/bpc-loas/guia-completo-para-maes-de-autistas-como-solicitar-o-bpc-loas/  /conteudos/bpc-loas-para-criancas-autistas/  301
+/bpc-loas/guia-definitivo-documentacao-para-solicitar-o-bpc-loas/  /conteudos/documentos-para-pedir-o-bpc-loas/  301
+/wp-login.php           /                             301
+/wp-admin/*             /                             301
+/feed/                  /conteudos/                   301

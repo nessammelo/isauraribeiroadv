@@ -1,0 +1,25 @@
+---
+import Area from '../layouts/Area.astro';
+const faq = [
+  { q: 'A pensão é sempre 30% do salário?', a: 'Não existe um percentual fixo na lei. O valor depende das necessidades da criança e da possibilidade de quem paga.' },
+  { q: 'Posso pedir pensão estando grávida?', a: 'Sim. Existem os alimentos gravídicos, que ajudam nas despesas da gestação e, depois do nascimento, podem virar pensão para a criança.' },
+  { q: 'E se o pai parar de pagar?', a: 'As parcelas em atraso podem ser cobradas na Justiça. A advogada explica as opções conforme o caso.' },
+  { q: 'O valor da pensão pode mudar?', a: 'Sim. Se a situação de quem paga ou as necessidades da criança mudarem, é possível pedir revisão.' },
+];
+---
+<Area title="Pensão alimentícia" seoTitle="Advogada de pensão alimentícia em Porto Alegre" category="pensao"
+  description="Pedido, revisão e cobrança de pensão alimentícia, inclusive durante a gravidez. Orientação jurídica para mães, 100% online."
+  intro="O pai não paga a pensão, paga pouco ou parou de pagar? Entenda os direitos do seu filho e como funciona o pedido, a revisão e a cobrança."
+  situations={['Você está grávida e o pai não ajuda nas despesas', 'O pai do seu filho nunca pagou pensão', 'A pensão está atrasada ou parou de ser paga', 'O valor atual não cobre mais as necessidades da criança']}
+  faq={faq}>
+  <h2>O que você precisa saber</h2>
+  <p>A pensão alimentícia é um direito do filho. Ela serve para cobrir as necessidades da criança, como alimentação, moradia, saúde, escola e lazer, e o valor considera tanto essas necessidades quanto a possibilidade de quem paga.</p>
+  <p>É possível pedir pensão mesmo durante a gravidez (alimentos gravídicos), pedir revisão quando a situação muda e cobrar na Justiça quando os pagamentos atrasam. Cada caso é avaliado individualmente.</p>
+  <h2>Documentos que costumam ser pedidos</h2>
+  <ul>
+    <li>Seus documentos pessoais (RG e CPF) e comprovante de residência</li>
+    <li>Certidão de nascimento do filho, ou comprovação da gravidez</li>
+    <li>Dados do pai que você souber (nome, endereço, onde trabalha)</li>
+    <li>Comprovantes de gastos da criança (escola, saúde, alimentação)</li>
+  </ul>
+</Area>

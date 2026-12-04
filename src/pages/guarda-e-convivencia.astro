@@ -1,0 +1,25 @@
+---
+import Area from '../layouts/Area.astro';
+const faq = [
+  { q: 'Guarda compartilhada quer dizer que a criança mora metade do tempo em cada casa?', a: 'Não necessariamente. Na guarda compartilhada os dois decidem juntos sobre a vida do filho, mas a criança pode ter uma casa de referência.' },
+  { q: 'Guarda compartilhada acaba com a pensão?', a: 'Não. Mesmo com guarda compartilhada, a pensão pode continuar sendo devida, conforme a renda de cada um e as necessidades da criança.' },
+  { q: 'Posso me mudar de cidade com meu filho?', a: 'Depende do tipo de guarda e do que já foi decidido. Em geral, é preciso acordo com o outro genitor ou autorização judicial.' },
+  { q: 'O pai não cumpre os dias de convivência. O que fazer?', a: 'Existem caminhos para reorganizar a convivência. A advogada avalia o histórico e explica as alternativas.' },
+];
+---
+<Area title="Guarda e convivência" seoTitle="Advogada de guarda de filhos em Porto Alegre" category="guarda"
+  description="Guarda compartilhada ou unilateral, regras de convivência e mudança de cidade com os filhos. Orientação jurídica para mães, 100% online."
+  intro="Quem fica com a criança, como dividir os dias de convivência e o que fazer quando o combinado não é cumprido."
+  situations={['Você está se separando e precisa definir a guarda', 'O pai não cumpre os dias de convivência', 'Você precisa mudar de cidade com o seu filho', 'O acordo de guarda atual não funciona mais']}
+  faq={faq}>
+  <h2>O que você precisa saber</h2>
+  <p>A guarda define quem toma as decisões sobre a vida do filho. Na guarda compartilhada, que a lei coloca como regra quando os dois têm condições, as decisões são tomadas em conjunto. Na unilateral, ficam com um dos genitores.</p>
+  <p>A convivência é o tempo que a criança passa com cada um. Ela pode ser combinada em acordo ou definida pela Justiça, sempre pensando no que é melhor para a criança.</p>
+  <h2>Documentos que costumam ser pedidos</h2>
+  <ul>
+    <li>Seus documentos pessoais e comprovante de residência</li>
+    <li>Certidão de nascimento dos filhos</li>
+    <li>Acordos ou decisões anteriores, se existirem</li>
+    <li>Informações sobre a rotina da criança (escola, saúde, atividades)</li>
+  </ul>
+</Area>
