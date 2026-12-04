@@ -12,7 +12,13 @@ export const SITE = {
   city: 'Porto Alegre',
   // Avaliações reais do perfil do Google, copiadas sem alterar o texto.
   // Formato: { name: 'Nome como aparece no Google', stars: 5, text: '...' }
-  reviews: [],
+  // Nota e total do perfil (atualizar de vez em quando)
+  googleRating: { score: '4,9', count: 575 },
+  reviews: [
+    { name: 'Sheila Duarte', stars: 5, text: 'Me chamo Sheila, sou moradora de canoas e o meu atendimento foi online e superou as minhas expectativas, es una ótima profissional . Dr. Isaura Ribeiro extremamente competente e ágil no retorno. Senti muita confiança desde a primeira conversa.' },
+    { name: 'Vivian Rodrigues', stars: 5, text: 'Excelente profissional. Ela é extremamente diligente, atenta a cada detalhe e não mede esforços para garantir os direitos dos nossos filhos. Para nós, mães que enfrentamos a jornada de criar os filhos sozinhas, encontrar uma profissional que luta ao nosso lado com tanta garra e empatia é um verdadeiro divisor de águas.' },
+    { name: 'Diulli Correa', stars: 5, text: 'Quero deixar registrado o quanto fiquei satisfeita com o atendimento da Dra. Isaura e do Dr. Gustavo. O atendimento foi maravilhoso, atencioso e muito profissional. Todo o processo foi realizado de forma totalmente online, o que facilitou muito para mim, pois sou de Alvorada. Mesmo à distância, me senti muito bem acolhida, orientada e segura durante todo o atendimento. Sou muito grata pelo carinho e profissionalismo de vocês. Super recomendo! 💗' },
+  ],
   url: 'https://isauraribeiroadvocacia.com.br',
 };
 

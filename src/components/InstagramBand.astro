@@ -14,7 +14,7 @@ import { SITE } from '../data/site.js';
     <svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#7A2848" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg>
     <div class="ig-txt">
       <h2>Avaliações no Google</h2>
-      <p>O que as clientes contam sobre o atendimento, no perfil da Isaura no Google.</p>
+      <p>{SITE.googleRating && <strong class="score"><span aria-hidden="true">★</span> {SITE.googleRating.score} de 5 · {SITE.googleRating.count} avaliações. </strong>}O que as clientes contam sobre o atendimento, no perfil da Isaura no Google.</p>
     </div>
     <a class="btn btn-contorno-escuro" href={SITE.googleReviews} rel="noopener">Ver avaliações no Google</a>
     {SITE.reviews.length > 0 && (
@@ -41,4 +41,5 @@ import { SITE } from '../data/site.js';
   .rev-card p{margin:0;font-size:15px;line-height:1.6;color:var(--texto)}
   .stars{color:#E6BA55;font-size:18px;letter-spacing:2px}
   .rev-name{font-size:13px;font-weight:600;color:var(--vinho)}
+  .score{color:var(--ameixa)} .score span{color:#E6BA55}
 </style>
