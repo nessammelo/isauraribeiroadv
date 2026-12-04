@@ -1,7 +1,7 @@
 ---
 import { SITE } from '../data/site.js';
 ---
-<section class="wrap section-sm">
+<section class="wrap section-sm" style="display:flex;flex-direction:column;gap:20px">
   <div class="ig on-dark">
     <svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#E6BA55" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.5" cy="6.5" r="0.6" fill="#E6BA55"></circle></svg>
     <div class="ig-txt">
@@ -10,10 +10,19 @@ import { SITE } from '../data/site.js';
     </div>
     <a class="btn btn-amarelo" href={SITE.instagram}>Seguir no Instagram</a>
   </div>
+  <div class="ig rev">
+    <svg aria-hidden="true" width="44" height="44" viewBox="0 0 24 24" fill="none" stroke="#7A2848" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"></path></svg>
+    <div class="ig-txt">
+      <h2>Avaliações no Google</h2>
+      <p>Veja, no perfil da Isaura no Google, as avaliações deixadas pelas clientes sobre o atendimento.</p>
+    </div>
+    <a class="btn btn-contorno-escuro" href={SITE.googleReviews} rel="noopener">Ver avaliações no Google</a>
+  </div>
 </section>
 <style>
   .ig{border-radius:24px;padding:32px;display:flex;flex-wrap:wrap;align-items:center;gap:24px}
   .ig-txt{flex:999 1 360px;display:flex;flex-direction:column;gap:6px}
   .ig-txt h2{font-size:clamp(22px,4vw,28px)}
-  .ig-txt p{color:#E9DDE4}
+  .on-dark .ig-txt p{color:#E9DDE4}
+  .rev{background:var(--areia)} .rev .ig-txt p{color:var(--texto)}
 </style>

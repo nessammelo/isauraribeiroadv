@@ -7,6 +7,8 @@ export const SITE = {
   phoneE164: '+5551989040555',
   instagram: 'https://instagram.com/isauraribeiro.adv',
   instagramHandle: '@isauraribeiro.adv',
+  // Trocar pelo link direto do perfil da Isaura no Google (botão Compartilhar do perfil)
+  googleReviews: 'https://www.google.com/maps/search/?api=1&query=Advogada+Isaura+Ribeiro+Porto+Alegre',
   city: 'Porto Alegre',
   url: 'https://isauraribeiroadvocacia.com.br',
 };
