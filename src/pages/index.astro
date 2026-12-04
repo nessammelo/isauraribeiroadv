@@ -3,6 +3,7 @@ import Base from '../layouts/Base.astro';
 import Faq from '../components/Faq.astro';
 import CtaBand from '../components/CtaBand.astro';
 import PostCard from '../components/PostCard.astro';
+import InstagramBand from '../components/InstagramBand.astro';
 import { SITE, AREAS, PARTNER_AREAS } from '../data/site.js';
 import { getPosts } from '../data/posts.js';
 const posts = (await getPosts()).slice(0, 3);
@@ -91,6 +92,8 @@ const faq = [
       <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr))">{posts.map((p) => <PostCard post={p} />)}</div>
     </section>
   )}
+
+  <InstagramBand />
 
   <div class="wrap section-sm"><Faq items={faq} /></div>
   <CtaBand />
