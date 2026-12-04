@@ -19,7 +19,7 @@ p{margin:0}
 .btn-escuro{background:var(--ameixa);color:var(--creme)} .btn-escuro:hover{background:var(--ameixa-2);color:var(--creme)}
 .btn-contorno{border-color:currentColor;color:var(--creme)} .btn-contorno:hover{color:var(--mostarda)}
 .btn-contorno-escuro{border-color:var(--ameixa);color:var(--ameixa)}
-.section{padding:72px 0} .section-sm{padding:48px 0}
+.section{padding-top:72px;padding-bottom:72px} .section-sm{padding-top:48px;padding-bottom:48px}
 .on-dark{background:var(--ameixa);color:var(--creme)} .on-dark h1,.on-dark h2,.on-dark h3{color:var(--creme)}
 .lead{font-size:18px;color:#E9DDE4;max-width:720px}
 .grid{display:grid;gap:20px}

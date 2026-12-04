@@ -8,7 +8,7 @@ const { title, description, jsonld } = Astro.props;
 const fullTitle = title === SITE.name ? title : `${title} | ${SITE.name}`;
 const canonical = new URL(Astro.url.pathname, Astro.site).href;
 const org = {
-  '@context': 'https://schema.org', '@type': 'LegalService', name: SITE.name, url: SITE.url,
+  '@context': 'https://schema.org', '@type': 'LegalService', name: SITE.name, url: SITE.url, image: `${SITE.url}/isaura.jpg`,
   telephone: SITE.phoneE164, address: { '@type': 'PostalAddress', addressLocality: 'Porto Alegre', addressRegion: 'RS', addressCountry: 'BR' },
   sameAs: [SITE.instagram], employee: { '@type': 'Person', name: SITE.lawyer, jobTitle: 'Advogada', identifier: SITE.oab },
 };
@@ -27,6 +27,7 @@ const schemas = [org, ...(jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) :
   <meta property="og:description" content={description} />
   <meta property="og:url" content={canonical} />
   <meta property="og:locale" content="pt_BR" />
+  <meta property="og:image" content={new URL('/isaura.jpg', Astro.site).href} />
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <link rel="sitemap" href="/sitemap-index.xml" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
