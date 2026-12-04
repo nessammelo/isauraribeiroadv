@@ -1,7 +1,7 @@
 ---
 title: "Gestante pode pedir pensão alimentícia? Entenda os alimentos gravídicos"
 description: "A mãe pode pedir pensão ainda na gravidez. Veja como funcionam os alimentos gravídicos, se é preciso exame de DNA e quais documentos separar."
-date: 2022-03-29
+date: 2026-12-04
 category: pensao
 ---
 

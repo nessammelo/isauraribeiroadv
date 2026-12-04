@@ -1,7 +1,7 @@
 ---
 title: "BPC/LOAS: quem tem direito, requisitos e como pedir"
 description: "Entenda o que é o BPC/LOAS, quem pode receber, qual é o critério de renda, quais documentos separar e como fazer o pedido no INSS."
-date: 2024-04-15
+date: 2026-12-04
 category: bpc-loas
 ---
 

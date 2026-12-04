@@ -1,7 +1,7 @@
 ---
 title: "Documentos para pedir o BPC/LOAS: lista completa"
 description: "Veja quais documentos separar para pedir o BPC/LOAS no INSS, tanto para idosos quanto para pessoas com deficiência."
-date: 2024-04-14
+date: 2026-12-04
 category: bpc-loas
 ---
 

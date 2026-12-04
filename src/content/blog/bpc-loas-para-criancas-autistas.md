@@ -1,7 +1,7 @@
 ---
 title: "BPC/LOAS para crianças autistas: como pedir"
 description: "Mães de crianças com autismo podem pedir o BPC/LOAS. Veja quem tem direito, quais documentos separar e o passo a passo do pedido no INSS."
-date: 2024-04-14
+date: 2026-12-04
 category: bpc-loas
 ---
 

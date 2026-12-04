@@ -1,7 +1,7 @@
 ---
 title: "BPC/LOAS para idosos: como pedir o benefício"
 description: "Idosos a partir de 65 anos de famílias de baixa renda podem ter direito ao BPC/LOAS. Veja os requisitos, os documentos e o passo a passo do pedido."
-date: 2024-04-14
+date: 2026-12-04
 category: bpc-loas
 ---
 
