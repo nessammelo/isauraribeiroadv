@@ -10,6 +10,9 @@ export const SITE = {
   // Trocar pelo link direto do perfil da Isaura no Google (botão Compartilhar do perfil)
   googleReviews: 'https://www.google.com/maps/search/?api=1&query=Advogada+Isaura+Ribeiro+Porto+Alegre',
   city: 'Porto Alegre',
+  // Avaliações reais do perfil do Google, copiadas sem alterar o texto.
+  // Formato: { name: 'Nome como aparece no Google', stars: 5, text: '...' }
+  reviews: [],
   url: 'https://isauraribeiroadvocacia.com.br',
 };
 
