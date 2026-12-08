@@ -11,14 +11,23 @@ import { SITE } from '../data/site.js';
     </div>
   </section>
   <section class="wrap split section" style="align-items:flex-start">
-    <div style="flex:1 1 280px;display:flex;justify-content:center"><img src="/isaura-2.webp" alt="Advogada Isaura Ribeiro" width="280" height="340" style="width:280px;height:340px;object-fit:cover;border-radius:24px" /></div>
+    <div class="fotos">
+      <img src="/isaura-2.webp" alt="Advogada Isaura Ribeiro" width="280" height="340" />
+      <img src="/isaura-jiujitsu.webp" alt="Isaura Ribeiro de quimono, com a faixa marrom de jiu-jitsu" width="280" height="340" loading="lazy" />
+    </div>
     <div class="main prose">
       <p>Isaura Ribeiro é advogada de Direito de Família, nascida em Esteio, no Rio Grande do Sul, com escritório em Porto Alegre.</p>
       <p>Vinda de uma família humilde, cresceu sem a mãe e sem conhecer o pai. Essa história a aproximou das mães solo, que hoje são o centro do seu trabalho.</p>
       <p>O escritório funciona de forma 100% online, para que as clientes possam ser orientadas sem sair de casa. Os principais temas são pensão alimentícia, guarda e convivência dos filhos, divórcio, inventário e herança, curatela e BPC/LOAS.</p>
       <p>Além da advocacia, a Isaura coordena grupos de mulheres em trabalho voluntário.</p>
+      <p>Fora do escritório, ela treina jiu-jitsu e é <strong>faixa marrom</strong>. O esporte ensina disciplina, paciência e a não desistir, valores que ela leva para o trabalho com as clientes.</p>
       <p class="meta">{SITE.lawyer} · {SITE.oab}</p>
     </div>
   </section>
   <CtaBand />
 </Base>
+<style>
+  .fotos{flex:1 1 300px;display:grid;grid-template-columns:1fr 1fr;gap:14px;max-width:440px;margin:0 auto}
+  .fotos img{width:100%;height:auto;aspect-ratio:280/340;object-fit:cover;border-radius:24px;display:block}
+  .fotos img:nth-child(2){margin-top:40px}
+</style>
