@@ -1,9 +1,9 @@
 ---
 title: "Divórcio: precisa de motivo, de prazo ou de juiz?"
 description: "Divórcio não precisa de motivo nem de prazo. Em muitos casos dá pra fazer no cartório. Veja quando e o que precisa ser decidido."
-date: 2026-12-04
+date: 2026-12-08
 category: divorcio
-draft: true
+draft: false
 ---
 
 Muita gente adia o divórcio porque acha que precisa provar alguma coisa, esperar um tempo ou enfrentar um processo longo. Na maioria das vezes, não é assim.
