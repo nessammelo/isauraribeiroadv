@@ -33,6 +33,17 @@ const schemas = [org, ...(jsonld ? (Array.isArray(jsonld) ? jsonld : [jsonld]) :
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  {SITE.gaId && (
+    <>
+      <script async src={`https://www.googletagmanager.com/gtag/js?id=${SITE.gaId}`}></script>
+      <script is:inline define:vars={{ gaId: SITE.gaId }}>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', gaId, { anonymize_ip: true });
+      </script>
+    </>
+  )}
   {schemas.map((s) => <script type="application/ld+json" set:html={JSON.stringify(s)} />)}
 </head>
 <body>

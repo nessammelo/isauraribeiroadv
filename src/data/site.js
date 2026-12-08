@@ -10,6 +10,8 @@ export const SITE = {
   instagramHandle: '@isauraribeiro.adv',
   // Link do perfil da Isaura no Google (botão Compartilhar do perfil)
   googleReviews: 'https://share.google/N9KiAmKzSACSgblWs',
+  // Google Analytics 4 (ID de métricas)
+  gaId: 'G-3JDHZGVJTT',
   city: 'Porto Alegre',
   // Avaliações reais do perfil do Google, copiadas sem alterar o texto.
   // Formato: { name: 'Nome como aparece no Google', info: 'X avaliações', color: '#cor do avatar', stars: 5, text: '...' }
