@@ -1,9 +1,9 @@
 ---
 title: "Inventário: prazo, cartório ou Justiça e o que fazer primeiro"
 description: "O inventário deve ser aberto em até 2 meses depois da morte. Veja quando dá pra fazer no cartório e o que acontece se atrasar."
-date: 2026-12-04
+date: 2026-12-09
 category: inventario
-draft: true
+draft: false
 ---
 
 Perder alguém da família já é difícil. Logo depois vem a dúvida: o que fazer com a casa, o carro e o dinheiro no banco? O inventário é o caminho pra organizar e dividir esses bens entre os herdeiros, que são as pessoas da família que têm direito a eles.
