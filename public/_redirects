@@ -20,3 +20,11 @@
 /wp-login.php           /                             301
 /wp-admin/*             /                             301
 /feed/                  /conteudos/                   301
+/category-service/all-services/  /  301
+/category-service/all-services   /  301
+/gva_event_cat/seminars/         /  301
+/gva_event_cat/seminars          /  301
+/portfolio/vr-solution-development/  /  301
+/portfolio/vr-solution-development   /  301
+/portfolio/web-traffic-management/   /  301
+/portfolio/web-traffic-management    /  301

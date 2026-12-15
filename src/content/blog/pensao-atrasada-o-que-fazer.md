@@ -1,9 +1,9 @@
 ---
 title: "Pensão atrasada: o que fazer quando o pai para de pagar"
 description: "Você não precisa esperar três meses pra cobrar pensão atrasada. Veja os caminhos, como o desconto no salário e a prisão do pai."
-date: 2026-12-04
+date: 2026-12-15
 category: pensao
-draft: true
+draft: false
 ---
 
 O mês vira, as contas chegam e a pensão não cai. Se isso está acontecendo com você, saiba: dá pra cobrar na Justiça, e alguns caminhos são rápidos.

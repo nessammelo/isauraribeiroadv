@@ -1,9 +1,9 @@
 ---
 title: "Pensão é sempre 30%? Como o juiz decide o valor"
 description: "A lei não diz que a pensão é 30%. Veja o que o juiz olha e como funciona o desconto direto no salário quando o pai tem carteira assinada."
-date: 2026-12-04
+date: 2026-12-15
 category: pensao
-draft: true
+draft: false
 ---
 
 “A pensão é 30% e pronto.” Muita gente fala isso. Mas a lei não diz 30%. Saber disso ajuda você a pedir a pensão do jeito certo.
