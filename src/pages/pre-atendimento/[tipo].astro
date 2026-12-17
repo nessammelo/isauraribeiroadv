@@ -1,0 +1,35 @@
+---
+// Páginas que a Isaura manda por link às clientes antes da primeira conversa.
+// noindex: não aparecem no Google nem no sitemap.
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../data/site.js';
+import { FORMULARIOS } from '../../data/pre-atendimento.js';
+export function getStaticPaths() {
+  return FORMULARIOS.map((f) => ({ params: { tipo: f.slug }, props: { form: f } }));
+}
+const { form } = Astro.props;
+const embed = `https://tally.so/embed/${form.id}?alignLeft=1&hideTitle=1&transparentBackground=1&dynamicHeight=1`;
+const link = `https://tally.so/r/${form.id}`;
+---
+<Base title={`Pré-atendimento: ${form.nome}`} description="Formulário de pré-atendimento da advogada Isaura Ribeiro." noindex>
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;gap:18px">
+      <h1>Pré-atendimento</h1>
+      <p class="lead">Responda as perguntas abaixo antes da nossa conversa. Assim a Isaura já chega sabendo do seu caso e o atendimento fica mais rápido.</p>
+    </div>
+  </section>
+  <section class="wrap section" style="display:flex;flex-direction:column;gap:20px">
+    <p class="aviso">🔒 Suas respostas são sigilosas e vão direto para a advogada.</p>
+    <iframe data-tally-src={embed} loading="lazy" width="100%" height="600" frameborder="0" marginheight="0" marginwidth="0" title={`Formulário de pré-atendimento: ${form.nome}`}></iframe>
+    <noscript><p>Se o formulário não aparecer, <a href={link}>abra ele aqui</a>.</p></noscript>
+    <p class="ajuda">Ficou com dúvida ou o formulário não abriu? <a href={link}>Abra o formulário em outra página</a> ou <a href={SITE.whatsapp}>fale com a Isaura pelo WhatsApp</a>.</p>
+  </section>
+  <script is:inline>
+    var d=document,w="https://tally.so/widgets/embed.js",v=function(){"undefined"!=typeof Tally?Tally.loadEmbeds():d.querySelectorAll("iframe[data-tally-src]:not([src])").forEach((function(e){e.src=e.dataset.tallySrc}))};if("undefined"!=typeof Tally)v();else if(d.querySelector('script[src="'+w+'"]')==null){var s=d.createElement("script");s.src=w,s.onload=v,s.onerror=v,d.body.appendChild(s);}
+  </script>
+</Base>
+
+<style>
+  .aviso { background: var(--areia); border-radius: 12px; padding: 14px 18px; margin: 0; }
+  .ajuda { font-size: .95rem; margin: 0; }
+</style>

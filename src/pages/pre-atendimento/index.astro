@@ -1,0 +1,26 @@
+---
+// Página de escolha: o link /pre-atendimento/ (o primeiro que foi ao ar) continua funcionando.
+import Base from '../../layouts/Base.astro';
+import { SITE } from '../../data/site.js';
+import { FORMULARIOS } from '../../data/pre-atendimento.js';
+---
+<Base title="Pré-atendimento" description="Formulários de pré-atendimento da advogada Isaura Ribeiro." noindex>
+  <section class="on-dark">
+    <div class="wrap" style="padding-top:56px;padding-bottom:56px;display:flex;flex-direction:column;gap:18px">
+      <h1>Pré-atendimento</h1>
+      <p class="lead">Escolha o assunto do seu caso e responda as perguntas antes da nossa conversa.</p>
+    </div>
+  </section>
+  <section class="wrap section" style="display:flex;flex-direction:column;gap:20px">
+    <div class="grid cards">
+      {FORMULARIOS.map((f) => (
+        <a class="card" href={`/pre-atendimento/${f.slug}/`}>
+          <span class="card-title">{f.nome}</span>
+          <span class="card-text">{f.texto}</span>
+          <span class="card-more">Abrir formulário →</span>
+        </a>
+      ))}
+    </div>
+    <p>Não sabe qual escolher? <a href={SITE.whatsapp}>Pergunte à Isaura pelo WhatsApp</a>.</p>
+  </section>
+</Base>
